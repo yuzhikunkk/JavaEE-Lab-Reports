@@ -1,0 +1,8 @@
+# Word / Office 临时文件
+~$*
+*.tmp
+*.bak
+
+# 系统文件
+Thumbs.db
+.DS_Store
